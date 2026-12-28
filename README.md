@@ -7,7 +7,7 @@ SanyChat sends Instagram DMs when comments match your campaign.
 You need free accounts on [GitHub](https://github.com/signup), [Vercel](https://vercel.com/signup) and [Zernio](https://zernio.com), plus an Instagram Business or Creator account.
 
 <!-- SANYCHAT_DEPLOY_LINK_START -->
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FREPLACE-ME%2Fsanychat&project-name=sanychat&repository-name=sanychat&env=SANYCHAT_PASSWORD&envDescription=Choose+a+password%2C+at+least+10+characters&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22neon%22%2C%22productSlug%22%3A%22neon%22%2C%22protocol%22%3A%22storage%22%7D%5D)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAazanM%2Fsanychat&project-name=sanychat&repository-name=sanychat&env=SANYCHAT_PASSWORD&envDescription=Choose+a+password%2C+at+least+10+characters&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22neon%22%2C%22productSlug%22%3A%22neon%22%2C%22protocol%22%3A%22storage%22%7D%5D)
 <!-- SANYCHAT_DEPLOY_LINK_END -->
 
 1. Click **Deploy with Vercel**. Sign in. Vercel copies the code to your GitHub and creates a Neon Postgres database. Choose one `SANYCHAT_PASSWORD` with at least 10 characters.
