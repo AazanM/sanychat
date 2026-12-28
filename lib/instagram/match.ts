@@ -1,0 +1,3 @@
+export function normalizeKeyword(value:string){return value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase().replace(/[’]/g,"'");}
+export function matchesKeyword(text:string,keyword:string,mode:'whole-word'|'substring'='whole-word'){const t=normalizeKeyword(text),k=normalizeKeyword(keyword).trim(); if(!k)return false; if(mode==='substring')return t.includes(k); const escaped=k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'); return new RegExp(`(?:^|[^\\p{L}\\p{N}_])${escaped}(?=$|[^\\p{L}\\p{N}_])`,'u').test(t);}
+export function findKeyword(text:string,keywords:string[],mode:'whole-word'|'substring'='whole-word'){return keywords.find(k=>matchesKeyword(text,k,mode));}

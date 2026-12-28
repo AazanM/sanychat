@@ -1,0 +1,3 @@
+import { describe,expect,it } from 'vitest';
+import { findKeyword,matchesKeyword,normalizeKeyword } from '../lib/instagram/match';
+describe('Instagram keyword matching',()=>{it('normalizes accents and case',()=>expect(normalizeKeyword('ÉXITO')).toBe('exito'));it('supports whole word boundaries',()=>{expect(matchesKeyword('Send LINK now','link')).toBe(true);expect(matchesKeyword('LINKED','link')).toBe(false)});it('supports substring mode',()=>expect(matchesKeyword('LINKED','link','substring')).toBe(true));it('returns first matching keyword',()=>expect(findKeyword('Try checklist now',['link','checklist'])).toBe('checklist'));});

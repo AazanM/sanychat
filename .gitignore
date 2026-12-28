@@ -1,0 +1,11 @@
+node_modules/
+.next/
+.vercel/
+.npm-cache/
+data/
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+.next-dev/
+.replyhub/
