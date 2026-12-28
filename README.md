@@ -2,7 +2,17 @@
 
 SanyChat sends Instagram DMs when comments match your campaign.
 
-## Deploy with Vercel
+## Set it up with your AI
+
+Paste this into Claude Code, Codex, Cursor or any AI chat that can open links:
+
+```
+Set up SanyChat with me. Read https://shop.sanedevs.com/sanychat.txt and guide me one step at a time.
+```
+
+It gives you every link and step, including the Zernio key.
+
+## Or do it yourself
 
 You need free accounts on [GitHub](https://github.com/signup), [Vercel](https://vercel.com/signup) and [Zernio](https://zernio.com), plus an Instagram Business or Creator account.
 
@@ -27,5 +37,3 @@ Vercel Hobby is free for personal, non-commercial use. Commercial use needs a Ve
 - **Vercel asks about payment or plan:** stop and read the plan screen. Hobby is non-commercial; do not choose a paid plan unless you want it.
 - **Login does not work:** use the exact password chosen during deployment. If you lost it, open the project in Vercel, go to Settings, then Environment Variables, set a new `SANYCHAT_PASSWORD`, and redeploy from the Deployments page.
 - **Instagram does not connect or the test does not match:** check that the key is full-access and the account is Business or Creator, then follow the message on `/setup`.
-
-Using Claude Code, Codex or Cursor? Open this folder and say **set up SanyChat**. It follows [the setup guide](SETUP-GUIDE.md) and gives you each link.

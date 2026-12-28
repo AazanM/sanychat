@@ -8,7 +8,7 @@ Never run SanyChat on this computer, never create a local database, never use a 
 Ask which of these they already have, and give links only for the missing ones: [GitHub](https://github.com/signup), [Vercel](https://vercel.com/signup), [Zernio](https://zernio.com). Their Instagram must be a Business or Creator account (Instagram app: Settings, then Account type and tools). Say once that Vercel's free plan is for non-commercial use, so a business needs its paid plan.
 
 ## 2. Put it online
-Give the Deploy with Vercel link from README.md. Tell them:
+Give them this link: [Deploy with Vercel](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAazanM%2Fsanychat&project-name=sanychat&repository-name=sanychat&env=SANYCHAT_PASSWORD&envDescription=Choose+a+password%2C+at+least+10+characters&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22neon%22%2C%22productSlug%22%3A%22neon%22%2C%22protocol%22%3A%22storage%22%7D%5D). Tell them:
 1. Sign in and press **Create**. Vercel copies the code to their GitHub.
 2. When it offers the **Neon** database, accept it and choose the free plan.
 3. For `SANYCHAT_PASSWORD`, make up a password of at least 10 characters and save it somewhere safe.
